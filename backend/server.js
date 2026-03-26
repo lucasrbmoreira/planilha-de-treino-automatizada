@@ -1,13 +1,13 @@
-const express = require('express');
-const cors = require('cors');
-const app = express();
-const PORT = 3000;
+ 
 
-app.use(cors());
-app.use(express.json());
+const dotenv = require('dotenv');
+const { GoogleGenerative
 
 app.get('/', (req, res) => {
-  res.json({ message: 'API Planilha Treinos Academia - POST /generate-plan' });
+  res.json({ 
+    message: 'API Planilha Treinos Academia com Gemini IA - POST /generate-plan',
+    gemini: process.env.GEMINI_API_KEY ? 'Configurada ✅' : 'Faltando .env GEMINI_API_KEY'
+  });
 });
 
 app.post('/generate-plan', (req, res) => {
@@ -83,8 +83,7 @@ app.post('/generate-plan', (req, res) => {
     }
   };
 
-  // Pega plano base e adapta para diasSemana
-  const basePlan = planos[objetivo]?.[nivel] || planos.hipertrofia.iniciante;
+
   const planilha = basePlan.slice(0, diasSemana).map((dia, index) => ({
     ...dia,
     semana: 1,

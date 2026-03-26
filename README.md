@@ -58,4 +58,4 @@ Quero agradecer a **toda equipe da GERAÇÃO TECH 3.0** pelo excelente trabalho 
 
 Acessem o meu repositório do projeto: [INSIRA LINK DO GITHUB AQUI]
 
-Feito com ❤️ por [Seu Nome] + BLACKBOXAI.
+Feito com ❤️ por João Lucas + BLACKBOXAI.
