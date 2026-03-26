@@ -56,6 +56,4 @@ Esse sistema **facilitaria todo esse processo**, mas é óbvio que **não irá s
 ## AGRADECIMENTOS 🎉
 Quero agradecer a **toda equipe da GERAÇÃO TECH 3.0** pelo excelente trabalho durante toda essa jornada. Foi um prazer fazer parte desse programa. Agradeço também pela atenção com o meu projeto. **Espero que tenham compreendido!**
 
-Acessem o meu repositório do projeto: [INSIRA LINK DO GITHUB AQUI]
-
 Feito com ❤️ por João Lucas + BLACKBOXAI.
